@@ -20,7 +20,8 @@ Fast, tidy, with a column view, search that looks into subfolders, and the real 
 [Usage](#usage) ·
 [Build from source](#build-from-source) ·
 [Security](#security) ·
-[Manual](docs/MANUAL.md)
+[Manual](docs/MANUAL.md) ·
+[Technical notes](docs/TECHNICAL.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-dark.png">
